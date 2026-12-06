@@ -15,7 +15,7 @@ import (
 	"github.com/T1mofey4/microservices/platform/pkg/logger"
 )
 
-const configPath = ".env"
+const configPath = "./deploy/compose/payment/.env"
 
 func main() {
 	err := config.Load(configPath)

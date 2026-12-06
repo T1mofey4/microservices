@@ -21,6 +21,14 @@ packages:
       InventoryClient:
       PaymentClient:
 
+  github.com/T1mofey4/microservices/order/internal/config:
+    interfaces:
+      LoggerConfig:
+      OrderHTTPConfig:
+      InventoryGRPCConfig:
+      PaymentGRPCConfig:
+      PostgresConfig:
+
   github.com/T1mofey4/microservices/inventory/internal/service:
     interfaces:
       PartService:
@@ -33,3 +41,4 @@ packages:
     interfaces:
       LoggerConfig:
       PaymentGRPCConfig:
+      
