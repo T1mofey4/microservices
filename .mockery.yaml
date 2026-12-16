@@ -37,6 +37,12 @@ packages:
     interfaces:
       PartRepository:
 
+  github.com/T1mofey4/microservices/inventory/internal/config:
+    interfaces:
+      LoggerConfig:
+      InventoryGRPCConfig:
+      MongoConfig:
+
   github.com/T1mofey4/microservices/payment/internal/config:
     interfaces:
       LoggerConfig:
