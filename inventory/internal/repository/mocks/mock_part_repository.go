@@ -81,6 +81,52 @@ func (_c *MockPartRepository_Get_Call) RunAndReturn(run func(context.Context, st
 	return _c
 }
 
+// InitParts provides a mock function with given fields: ctx
+func (_m *MockPartRepository) InitParts(ctx context.Context) error {
+	ret := _m.Called(ctx)
+
+	if len(ret) == 0 {
+		panic("no return value specified for InitParts")
+	}
+
+	var r0 error
+	if rf, ok := ret.Get(0).(func(context.Context) error); ok {
+		r0 = rf(ctx)
+	} else {
+		r0 = ret.Error(0)
+	}
+
+	return r0
+}
+
+// MockPartRepository_InitParts_Call is a *mock.Call that shadows Run/Return methods with type explicit version for method 'InitParts'
+type MockPartRepository_InitParts_Call struct {
+	*mock.Call
+}
+
+// InitParts is a helper method to define mock.On call
+//   - ctx context.Context
+func (_e *MockPartRepository_Expecter) InitParts(ctx interface{}) *MockPartRepository_InitParts_Call {
+	return &MockPartRepository_InitParts_Call{Call: _e.mock.On("InitParts", ctx)}
+}
+
+func (_c *MockPartRepository_InitParts_Call) Run(run func(ctx context.Context)) *MockPartRepository_InitParts_Call {
+	_c.Call.Run(func(args mock.Arguments) {
+		run(args[0].(context.Context))
+	})
+	return _c
+}
+
+func (_c *MockPartRepository_InitParts_Call) Return(_a0 error) *MockPartRepository_InitParts_Call {
+	_c.Call.Return(_a0)
+	return _c
+}
+
+func (_c *MockPartRepository_InitParts_Call) RunAndReturn(run func(context.Context) error) *MockPartRepository_InitParts_Call {
+	_c.Call.Return(run)
+	return _c
+}
+
 // ListParts provides a mock function with given fields: ctx, filter
 func (_m *MockPartRepository) ListParts(ctx context.Context, filter model.PartsFilter) ([]model.Part, error) {
 	ret := _m.Called(ctx, filter)
